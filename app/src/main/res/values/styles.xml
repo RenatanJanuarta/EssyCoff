@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Overlay to make any ShapeableImageView fully circular -->
+    <style name="ShapeAppearanceOverlay.EssyCoff.Full">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <!-- Alias to cover references without the .Full suffix -->
+    <style name="ShapeAppearanceOverlay.EssyCoff" parent="@style/ShapeAppearanceOverlay.EssyCoff.Full" />
+    
+    <!-- CircleImageView style -->
+    <style name="CircleImageView" parent="Theme.AppCompat.Light">
+        <item name="android:scaleType">centerCrop</item>
+        <item name="android:adjustViewBounds">true</item>
+        <item name="android:background">?attr/selectableItemBackground</item>
+    </style>
+</resources>
